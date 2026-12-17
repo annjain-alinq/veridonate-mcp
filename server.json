@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "org.veridonate/charity-verification",
+  "title": "Veridonate Charity Verification",
+  "description": "Verify 3.3M+ US 501(c)(3) charities against IRS and state public records, Form 990 financials, governance ratings, and vetted cause funds.",
+  "version": "1.0.0",
+  "websiteUrl": "https://veridonate.org/developers",
+  "repository": {
+    "url": "https://github.com/annjain-alinq/veridonate-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://veridonate.org/api/mcp"
+    }
+  ]
+}
